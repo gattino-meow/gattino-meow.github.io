@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build-and-deploy:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     steps:
       # Checkout repository
@@ -34,7 +34,6 @@ jobs:
       # Installazione dipendenze
       - name: Installazione dipendenze
         run: |
-          python -m pip install --upgrade pip
           pip install "httpx[h2]"
 
       # Esecuzione script
