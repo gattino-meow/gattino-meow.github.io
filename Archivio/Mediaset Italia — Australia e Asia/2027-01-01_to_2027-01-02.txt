@@ -1,0 +1,130 @@
+==================================================
+📅 DATA: 2027-01-01
+==================================================
+01:02 - 01:56 - AVANTI UN ALTRO
+GAME SHOW/QUIZ
+--------------------------------------------------
+02:00 - 02:34 - TG5
+TELEGIORNALE
+--------------------------------------------------
+02:34 - 03:17 - SPORT MEDIASET
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+03:17 - 03:28 - SPORT MEDIASET EXTRA
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+03:28 - 05:10 - MATTINO CINQUE NEWS
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+05:10 - 06:36 - UN NATALE AL SUD
+COMMEDIA
+--------------------------------------------------
+06:36 - 07:06 - STUDIO APERTO MAG
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+07:06 - 08:52 - UNA NUOVA VITA -- 3
+DRAMMATICO
+--------------------------------------------------
+08:52 - 09:17 - MESSAGGIO DEL PRESIDENTE DELLA REPUBBLICA
+ALTRI EVENTI
+--------------------------------------------------
+09:17 - 14:15 - CAPODANNO IN MUSICA
+MUSICALE
+--------------------------------------------------
+14:15 - 15:12 - DIARIO DEL GIORNO
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+15:12 - 15:43 - STUDIO APERTO MAG
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+15:43 - 16:41 - 4 DI SERA NEWS
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+16:41 - 17:33 - AVANTI UN ALTRO
+GAME SHOW/QUIZ
+--------------------------------------------------
+18:00 - 18:22 - SPORT MEDIASET
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+18:22 - 19:14 - DIARIO DEL GIORNO
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+19:14 - 20:10 - 4 DI SERA NEWS
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+20:10 - 21:39 - FORUM
+PROGRAMMA DI SERVIZIO
+--------------------------------------------------
+21:39 - 22:52 - LO SPORTELLO DI FORUM
+PROGRAMMA DI SERVIZIO
+--------------------------------------------------
+22:52 - 23:15 - BEAUTIFUL -- 8539
+SENTIMENTALE
+--------------------------------------------------
+23:15 - 23:46 - STUDIO APERTO MAG
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+23:46 - 01:01 - THE ROYAL SAGA -AUTUNNO 2026(ED.2) -- THE ROYAL SAGA- AUTUNNO 2026 (ED. 2)- CON JINGLE NATALIZIO
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+
+==================================================
+📅 DATA: 2027-01-02
+==================================================
+00:52 - 01:45 - AVANTI UN ALTRO
+GAME SHOW/QUIZ
+--------------------------------------------------
+02:00 - 02:34 - TG5
+TELEGIORNALE
+--------------------------------------------------
+02:34 - 03:17 - SPORT MEDIASET
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+03:18 - 03:31 - SPORT MEDIASET EXTRA -- 01/01/2027
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+03:30 - 04:59 - UN COCCODRILLO PER AMICO
+COMMEDIA
+--------------------------------------------------
+04:59 - 06:40 - CORTINA EXPRESS
+COMMEDIA
+--------------------------------------------------
+06:40 - 07:10 - STUDIO APERTO MAG
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+07:10 - 08:58 - UNA NUOVA VITA -- 4
+DRAMMATICO
+--------------------------------------------------
+09:00 - 09:12 - PRIMA PAGINA TG5 -- 01/01/2027
+TELEGIORNALE
+--------------------------------------------------
+09:12 - 09:43 - TG5
+TELEGIORNALE
+--------------------------------------------------
+09:43 - 11:28 - CHI HA INCASTRATO BABBO NATALE?
+COMMEDIA
+--------------------------------------------------
+11:28 - 12:51 - A CAPODANNO TUTTI DA ME
+COMMEDIA
+--------------------------------------------------
+12:51 - 15:04 - VIAGGIO NELLA GRANDE BELLEZZA - SPECIALE QUIRINALE
+PROGRAMMI RELIGIOSI
+--------------------------------------------------
+15:04 - 15:37 - STUDIO APERTO MAG
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+15:37 - 16:35 - 4 DI SERA NEWS
+RUBRICA DI ATTUALITA'
+--------------------------------------------------
+16:35 - 17:27 - AVANTI UN ALTRO
+GAME SHOW/QUIZ
+--------------------------------------------------
+18:00 - 18:22 - SPORT MEDIASET
+TELEGIORNALE SPORTIVO
+--------------------------------------------------
+18:22 - 19:09 - FOCUS NATURA - UN MONDO PERFETTO -- ROTTA A SUD-EST
+NATURA/AMBIENTE/ETNOLOGIA
+--------------------------------------------------
+19:09 - 20:37 - UN NATALE AL SUD
+COMMEDIA
+--------------------------------------------------
